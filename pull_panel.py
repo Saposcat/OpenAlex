@@ -63,12 +63,13 @@ class Api:
 
     def get(self, path, params):
         q = dict(params)
-        if self.key:
-            q["api_key"] = self.key
         url = BASE + path + "?" + urllib.parse.urlencode(q, safe=":,|*")
         for attempt in range(8):
             try:
-                req = urllib.request.Request(url, headers={"User-Agent": UA})
+                hdrs = {"User-Agent": UA}
+                if self.key:
+                    hdrs["Authorization"] = "Bearer " + self.key
+                req = urllib.request.Request(url, headers=hdrs)
                 with urllib.request.urlopen(req, timeout=90) as r:
                     self.calls += 1
                     rem = r.headers.get("X-RateLimit-Remaining")
