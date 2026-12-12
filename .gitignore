@@ -1,0 +1,4 @@
+test/
+__pycache__/
+*.tmp
+state/checkpoint_test.json
