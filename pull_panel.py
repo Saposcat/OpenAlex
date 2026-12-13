@@ -29,7 +29,7 @@ Usage:
   python3 pull_panel.py --progress           # just print progress.json
 """
 import argparse, csv, gzip, io, json, os, random, subprocess, sys, time
-import urllib.error, urllib.parse, urllib.request
+import http.client, urllib.error, urllib.parse, urllib.request
 from datetime import date, datetime, timezone
 
 BASE = "https://api.openalex.org"
@@ -92,7 +92,7 @@ class Api:
                 # 4xx other than 429: show the error (never the key) and stop
                 safe_url = BASE + path + "?" + urllib.parse.urlencode(params, safe=":,|*")
                 sys.exit(f"HTTP {e.code} for {safe_url}\n{body}")
-            except (urllib.error.URLError, TimeoutError):
+            except (urllib.error.URLError, OSError, http.client.HTTPException, ValueError):
                 time.sleep(2 ** min(attempt, 5))
         sys.exit("OpenAlex kept failing; state is saved, rerun later.")
 
