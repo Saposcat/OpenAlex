@@ -1,7 +1,7 @@
 {
  "calls_by_day": {
   "2026-12-12": 3995,
-  "2026-12-13": 8925
+  "2026-12-13": 10001
  },
  "stage1_done": [
   "33|2015",
@@ -1879,7 +1879,7 @@
    "page": 100
   }
  },
- "stage3_authors_done": 4500,
- "stage3_batch": 45,
- "stage3_cursor": "Ils5MS4wLCAxNiwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c0Mzg2OTE3OTIzJ10i"
+ "stage3_authors_done": 6200,
+ "stage3_batch": 62,
+ "stage3_cursor": "IlsnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c0NDAzMTY2NjIwJ10i"
 }
