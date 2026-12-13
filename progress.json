@@ -1,9 +1,9 @@
 {
- "api_remaining_today": "9105",
- "calls_today_utc": 896,
- "est_days_left": 3.3,
+ "api_remaining_today": "7792",
+ "calls_today_utc": 2209,
+ "est_days_left": 3.1,
  "note": "overall_pct weights stages by estimated calls; stage 3 size is a guess until it runs",
- "overall_pct": 14.2,
+ "overall_pct": 17.8,
  "stage1": {
   "done": 1560,
   "pct": 100.0,
@@ -11,8 +11,8 @@
   "unit": "field-periods"
  },
  "stage2": {
-  "done": 165600,
-  "pct": 21.2,
+  "done": 296900,
+  "pct": 38.1,
   "target": 780000,
   "unit": "seed papers"
  },
@@ -23,6 +23,6 @@
   "unit": "authors"
  },
  "status": "running",
- "updated_utc": "2026-12-13T00:14:24+00:00",
- "usd_today_est": 0.0896
+ "updated_utc": "2026-12-13T00:29:27+00:00",
+ "usd_today_est": 0.2209
 }
