@@ -1,7 +1,7 @@
 {
  "calls_by_day": {
   "2026-12-12": 3995,
-  "2026-12-13": 5982
+  "2026-12-13": 7672
  },
  "stage1_done": [
   "33|2015",
@@ -1614,6 +1614,18 @@
    "done": true,
    "page": 100
   },
+  "15|2019": {
+   "done": true,
+   "page": 100
+  },
+  "15|2020": {
+   "done": true,
+   "page": 100
+  },
+  "15|2021": {
+   "done": true,
+   "page": 100
+  },
   "16|2019": {
    "done": true,
    "page": 100
@@ -1782,6 +1794,18 @@
    "done": true,
    "page": 100
   },
+  "30|2019": {
+   "done": true,
+   "page": 100
+  },
+  "30|2020": {
+   "done": true,
+   "page": 100
+  },
+  "30|2021": {
+   "done": true,
+   "page": 100
+  },
   "31|2019": {
    "done": true,
    "page": 100
@@ -1818,13 +1842,29 @@
    "done": true,
    "page": 100
   },
+  "34|2019": {
+   "done": true,
+   "page": 89
+  },
+  "34|2020": {
+   "done": true,
+   "page": 86
+  },
+  "34|2021": {
+   "done": true,
+   "page": 83
+  },
   "35|2019": {
    "done": true,
    "page": 100
   },
   "35|2020": {
-   "done": false,
-   "page": 41
+   "done": true,
+   "page": 100
+  },
+  "35|2021": {
+   "done": true,
+   "page": 100
   },
   "36|2019": {
    "done": true,
@@ -1839,7 +1879,7 @@
    "page": 100
   }
  },
- "stage3_authors_done": 0,
- "stage3_batch": 0,
- "stage3_cursor": "*"
+ "stage3_authors_done": 1300,
+ "stage3_batch": 13,
+ "stage3_cursor": "Ils4NS4wLCA3LCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzQ0MDI0Njg2MDUnXSI="
 }
