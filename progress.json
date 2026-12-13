@@ -1,6 +1,6 @@
 {
- "api_remaining_today": "1085",
- "calls_today_utc": 8916,
+ "api_remaining_today": "1076",
+ "calls_today_utc": 8925,
  "est_days_left": 2.4,
  "note": "overall_pct weights stages by estimated calls; stage 3 size is a guess until it runs",
  "overall_pct": 37.0,
@@ -23,6 +23,6 @@
   "unit": "authors"
  },
  "status": "running",
- "updated_utc": "2026-12-13T01:25:44+00:00",
- "usd_today_est": 0.8916
+ "updated_utc": "2026-12-13T01:26:09+00:00",
+ "usd_today_est": 0.8925
 }
