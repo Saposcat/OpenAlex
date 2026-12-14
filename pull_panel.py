@@ -214,7 +214,8 @@ class Runner:
         s1_total = n_fields * len(periods())
         s1_done = len(self.cp["stage1_done"])
         s2_total = n_fields * len(SEED_YEARS) * (SEED_SAMPLE // 100)
-        s2_done = sum(v.get("page", 0) for v in self.cp["stage2"].values())
+        # a finished stratum counts as full even if the field had fewer works than the sample
+        s2_done = sum((SEED_SAMPLE // 100) if v.get("done") else v.get("page", 0) for v in self.cp["stage2"].values())
         s3_total = n_fields * AUTHORS_PER_FIELD
         s3_done = self.cp.get("stage3_authors_done", 0)
         pct = lambda d, t: (min(d / t, 1.0) if t else 0.0)
