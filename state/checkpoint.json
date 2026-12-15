@@ -3,7 +3,7 @@
   "2026-12-12": 3995,
   "2026-12-13": 10001,
   "2026-12-14": 9992,
-  "2026-12-15": 2843
+  "2026-12-15": 4703
  },
  "stage1_done": [
   "33|2015",
@@ -1881,7 +1881,7 @@
    "page": 100
   }
  },
- "stage3_authors_done": 27300,
- "stage3_batch": 273,
- "stage3_cursor": "Ils4OC4wLCAyMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1czMTEzNzk4MDM2J10i"
+ "stage3_authors_done": 30200,
+ "stage3_batch": 302,
+ "stage3_cursor": "Ils5OC4wLCAxMDcsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMjkxNzU5MTg2MyddIg=="
 }
