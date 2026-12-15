@@ -383,7 +383,7 @@ def git_commit(msg):
         r = subprocess.run(["git", "diff", "--cached", "--quiet"])
         if r.returncode != 0:
             subprocess.run(["git", "commit", "-q", "-m", msg], check=True)
-            subprocess.run(["git", "push", "-q"], check=True)
+            subprocess.run(["git", "push", "-q", "origin", "HEAD"], check=True)
     except subprocess.CalledProcessError as e:
         print("git commit/push failed:", e, flush=True)
 
